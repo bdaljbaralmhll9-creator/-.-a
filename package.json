@@ -1,0 +1,12 @@
+{
+  "name": "telegram-auto-reply-bot",
+  "version": "2.0.0",
+  "description": "Telegram Business Auto-Reply Bot with Yemeni dialect & extensive Arabic keywords",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
